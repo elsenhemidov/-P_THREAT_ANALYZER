@@ -1,0 +1,14 @@
+Dec 05 08:10:02 server sshd[101]: Accepted password for admin from 192.168.1.10 port 52100 ssh2
+Dec 05 08:11:12 server sshd[102]: Failed password for invalid user admin from 45.155.205.10 port 52201 ssh2
+Dec 05 08:11:19 server sshd[103]: Failed password for invalid user root from 45.155.205.10 port 52203 ssh2
+Dec 05 08:11:25 server sshd[104]: Failed password for invalid user test from 45.155.205.10 port 52205 ssh2
+Dec 05 08:11:31 server sshd[105]: Failed password for invalid user guest from 45.155.205.10 port 52207 ssh2
+Dec 05 08:11:38 server sshd[106]: Failed password for invalid user oracle from 45.155.205.10 port 52209 ssh2
+Dec 05 08:12:02 server sshd[107]: Failed password for invalid user root from 185.220.101.1 port 53001 ssh2
+Dec 05 08:12:10 server sshd[108]: Failed password for invalid user root from 185.220.101.1 port 53002 ssh2
+Dec 05 08:12:18 server sshd[109]: Failed password for invalid user root from 185.220.101.1 port 53003 ssh2
+Dec 05 08:13:01 server sshd[110]: Accepted password for user1 from 192.168.1.15 port 53010 ssh2
+Dec 05 08:14:44 server sshd[111]: Connection closed by authenticating user admin 203.0.113.25 port 54000 [preauth]
+Dec 05 08:15:02 server sshd[112]: Failed password for invalid user admin from 198.51.100.23 port 54001 ssh2
+Dec 05 08:12:26 server sshd[113]: Failed password for invalid user deploy from 185.220.101.1 port 53004 ssh2
+Dec 05 08:12:34 server sshd[114]: Failed password for invalid user support from 185.220.101.1 port 53005 ssh2
